@@ -1,0 +1,11 @@
+Welcome to the EmailData wiki!
+#intro # 
+##download demo ## 
+> > > > 
+##guide ##
+1.launch app,there will be four jpg copied to file dir,you will see in the list Tab;
+2.tap the performing Tab,tap Backup button,current jpg files will be ziped and send a mail;
+3.tap the list Tab,delete one or more cell, the jpg files also be deleted;
+4.Use Mail app to open the backup mail,long press the zip attatchment,choose "copy to EmailData";
+5.Mail will launch the EmailData demo app,the backup zip file will be unzipped, and the jpg files will be recovered;
+6.in the list Tab,you will see the entire four jpg files; 
